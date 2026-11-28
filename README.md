@@ -19,7 +19,7 @@ folder corresponds to a lab session or exercise.
 | `Lab 3`     | HTML5 | 04-11-2026 |
 | `Lab 4`     | CSS 1 | 11-11-2026 |
 | `Lab 5`     | CSS 2 | 18-11-2026 |
-
+| `Lab 6`     | JavaScript| 25-11-2026 |
 
 ## Technologies Used
 
