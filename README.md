@@ -21,6 +21,7 @@ folder corresponds to a lab session or exercise.
 | `Lab 5`     | CSS 2 | 18-11-2026 |
 | `Lab 6`     | JavaScript| 25-11-2026 |
 | `Lab 7`     | HTML, CSS and JavaScript| 09-12-2026 |
+| `Lab 8`     | Bootstrap| 16-12-2026 |
 
 ## Technologies Used
 
