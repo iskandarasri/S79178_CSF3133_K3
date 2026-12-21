@@ -1,0 +1,33 @@
+/*
+Error 13 (theme.css, Line 1): Wrong selector root, changed :root 
+Error 14 (theme.css, Line 2): Missing semicolon after --bs-primary: #FF5722 
+Error 15 (theme.css, Line 8): Invalid CSS value text-align: centre, changed to text-align: center 
+Error 16 (theme.css, Line 10): Missing semicolon after margin-bottom: 20px 
+Error 17 (theme.css, Line 13): Invalid pseudo-class .card:hovered, changed to .card:hover
+*/
+
+:root {
+  --bs-primary: #FF5722;
+  --bs-body-font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.card:hover {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
